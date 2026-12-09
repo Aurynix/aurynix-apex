@@ -25,6 +25,7 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 COPY README.md config.json ./
 COPY src ./src
 COPY app ./app
+COPY .streamlit ./.streamlit
 RUN --mount=type=cache,target=/root/.cache/uv \
     uv sync --frozen --no-dev
 

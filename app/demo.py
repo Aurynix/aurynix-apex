@@ -24,6 +24,11 @@ import streamlit as st
 from apex.config import load_config
 
 LOGO = str(Path(__file__).with_name("icon.svg"))
+# Streamlit always writes white on primary buttons, which is too faint on the dark theme's
+# pink. These are the brand kit's on-accent colours for light and dark (.streamlit/config.toml).
+BUTTON_TEXT_CSS = """<style>
+[data-testid^="stBaseButton-primary"] { color: light-dark(#fff7ee, #17120f) !important; }
+</style>"""
 DEMO_SOURCE = "demo_seed"
 DISPLAY_TIMEZONE = ZoneInfo("Asia/Jerusalem")  # follows daylight saving by itself
 DISPLAY_TIMEZONE_NAME = "Jerusalem time"
@@ -398,6 +403,7 @@ def tab_monitoring() -> None:
 def main() -> None:
     st.set_page_config(page_title="Aurynix Apex", page_icon=LOGO, layout="wide")
     st.logo(LOGO, size="large")
+    st.html(BUTTON_TEXT_CSS)
     st.title("Aurynix Apex: lead scoring")
     try:
         with st.spinner("API is starting up, please wait. This can take up to 2 minutes..."):
