@@ -1,0 +1,29 @@
+# Colours from the Aurynix brand kit v2.0.3: tokens/tokens.json in
+# github.com/Aurynix/aurynix-brand. The name after each value is the kit's token.
+# Light or dark follows the visitor's device.
+
+[theme.light]
+primaryColor = "#8b1c2c"  # fill
+backgroundColor = "#f6efe3"  # bg
+secondaryBackgroundColor = "#ede2cf"  # sand
+textColor = "#2a211c"  # text
+linkColor = "#8b1c2c"  # accent
+borderColor = "#e3d8c6"  # line
+chartCategoricalColors = ["#4f6b3a", "#8b1c2c"]  # olive, accent
+
+[theme.light.sidebar]
+backgroundColor = "#fffcf7"  # bg-sunk
+secondaryBackgroundColor = "#ede2cf"  # sand
+
+[theme.dark]
+primaryColor = "#ee8f99"  # accent
+backgroundColor = "#17120f"  # bg
+secondaryBackgroundColor = "#2b231e"  # sand
+textColor = "#f2e8da"  # text
+linkColor = "#ee8f99"  # accent
+borderColor = "#3a2f28"  # line
+chartCategoricalColors = ["#a3c18a", "#ee8f99"]  # olive, accent
+
+[theme.dark.sidebar]
+backgroundColor = "#201915"  # bg-sunk
+secondaryBackgroundColor = "#2b231e"  # sand

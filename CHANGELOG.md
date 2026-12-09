@@ -10,6 +10,7 @@ Software versions of Aurynix Apex. The **model version** (`apex-v1.0.0`, in `con
 - `make run`, `make run-prod`, `make monitor`, and `make retrain` read `.env`.
 - Streamlit demo: run times read "last run 2 min ago (7 Nov 2026, 00:48 Jerusalem time)", "Performance on real outcomes" is now "Performance on recorded outcomes", and on demo data a caption explains the score and the "vs. test" change is shown in a neutral color. The monitoring page explains PSI (Population Stability Index) and its thresholds above the drift table, and what the data quality table shows. The thresholds in that text come from `config.json`. The monitoring tables use the same field labels as the Score a lead tab ("Occupation", "Website visits", "Time per visit"), missing rates are shown as percentages, and the segment chart reads High, Medium, Low with its axis starting at 0. The Score a CSV table and download add the file's row number and the main input fields; the table shows time on website in minutes, while the download keeps seconds (`time_on_website`) so it can be uploaded again.
 - Streamlit demo: the Aurynix logo replaces the emoji in the page header and browser tab.
+- Streamlit demo: the new Aurynix logo and colours, from the brand kit v2.0.3 (`.streamlit/config.toml`), in light and dark.
 
 **Fixed**
 - Rejected requests are logged at 2,000 characters at most: a huge invalid request could otherwise fill the database.

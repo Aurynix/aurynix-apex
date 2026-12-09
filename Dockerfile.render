@@ -26,6 +26,7 @@ RUN uv sync --frozen --no-dev --no-install-project
 COPY README.md config.json ./
 COPY src ./src
 COPY app ./app
+COPY .streamlit ./.streamlit
 COPY deploy/models ./models
 COPY deploy/demo_seed.json ./deploy/demo_seed.json
 RUN uv sync --frozen --no-dev
